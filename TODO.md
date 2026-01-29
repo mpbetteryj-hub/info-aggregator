@@ -8,10 +8,7 @@
 
 ### 1. ✅ 配置 Notion MCP (用于同步关注点) - 已完成
 
-关注点页面已配置：
-```
-https://www.notion.so/panoramichillscapital/Overview-19e6667972a480c98d46ff61735ea6b5
-```
+关注点页面已配置（见本地 config.yaml）
 
 ### 2. 配置 Google API (用于读取 Gmail)
 

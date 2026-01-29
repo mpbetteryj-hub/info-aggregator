@@ -6,13 +6,9 @@
 
 ### Notion 关注点同步
 
-系统从以下 Notion 页面读取用户关注点：
+系统从 Notion 页面读取用户关注点，配置见 `config.yaml`。
 
-```
-https://www.notion.so/panoramichillscapital/Overview-19e6667972a480c98d46ff61735ea6b5
-```
-
-用户在此页面更新关注点，系统每次运行时自动同步。
+用户在 Notion 页面更新关注点，系统每次运行时自动同步。
 
 ### 其他配置
 

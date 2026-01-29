@@ -3,8 +3,8 @@
 # Notion 配置
 notion:
   # 关注点页面 - 用户在此维护关注的公司/标的/主题
-  focus_page_url: "https://www.notion.so/panoramichillscapital/Overview-19e6667972a480c98d46ff61735ea6b5"
-  focus_page_id: "19e6667972a480c98d46ff61735ea6b5"
+  # focus_page_url: "YOUR_NOTION_PAGE_URL"
+  # focus_page_id: "YOUR_PAGE_ID"
 
 # 信息源配置
 sources:

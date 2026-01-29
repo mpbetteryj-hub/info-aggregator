@@ -4,6 +4,7 @@
 credentials.json
 token.json
 secrets.yaml
+config.local.yaml
 
 # Python
 __pycache__/
