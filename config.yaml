@@ -1,0 +1,49 @@
+# Info Aggregator 配置文件
+
+# Notion 配置
+notion:
+  # 关注点页面 - 用户在此维护关注的公司/标的/主题
+  focus_page_url: "https://www.notion.so/panoramichillscapital/Overview-19e6667972a480c98d46ff61735ea6b5"
+  focus_page_id: "19e6667972a480c98d46ff61735ea6b5"
+
+# 信息源配置
+sources:
+  gmail:
+    enabled: false
+    # credentials_file: "credentials.json"
+
+  alphapai:
+    enabled: false
+    url: "https://alphapai-web.rabyte.cn/reading/home/my-focus"
+    # username: ""
+    # password: ""
+
+  twitter:
+    enabled: false
+    # username: ""
+    # password: ""
+    # lists: []
+
+  jiuqian:
+    enabled: false
+    url: "https://research.meritco-group.com/forum?type=forum&forumId=2278"
+    # username: ""
+    # password: ""
+
+  ainews:
+    enabled: false
+    url: "https://news.smol.ai/issues"
+    # username: ""
+    # password: ""
+
+# 运行配置
+schedule:
+  # 每天运行时间 (待配置)
+  # run_time: "08:00"
+  # 抓取时间范围 (小时)
+  lookback_hours: 24
+
+# LLM 配置
+llm:
+  # provider: "claude"  # claude / openai / local
+  # api_key: ""

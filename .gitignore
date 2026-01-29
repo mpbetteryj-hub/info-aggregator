@@ -1,0 +1,33 @@
+# 敏感信息
+.env
+*.env
+credentials.json
+token.json
+secrets.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 日志和输出
+logs/
+*.log
+output/
+
+# Playwright
+playwright/.auth/
