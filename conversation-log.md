@@ -56,9 +56,36 @@
 
 ---
 
+## 2026-01-29 第二次沟通 - 项目配置
+
+### 已完成
+
+1. **Notion MCP 配置** ✅
+   - 用户已配置 Notion MCP
+   - 关注点页面已设定（存于 config.local.yaml）
+
+2. **项目文件结构** ✅
+   - `README.md` - 项目说明
+   - `config.yaml` - 配置模板（公开）
+   - `config.local.yaml` - 本地敏感配置（不推送）
+   - `.gitignore` - 排除敏感文件
+
+3. **Git 初始化** ✅
+   - 本地 git 仓库已创建
+   - 已推送到 GitHub: https://github.com/mpbetteryj-hub/info-aggregator
+
+### 待办（下次继续）
+
+1. 配置 Google API (Gmail/Substack)
+2. 提供平台账号 (Alpha派/Twitter/久谦/AI News)
+3. 回答运行配置问题（时间、LLM 选择等）
+4. 开始开发
+
+---
+
 ## 待补充信息
 
-1. Notion 中关注点文档的具体结构
+1. ~~Notion 中关注点文档的具体结构~~ ✅ 已通过 Notion MCP 配置
 2. Twitter List 的具体情况
 3. Watchlist 具体股票列表
 4. 各平台的账号信息（后续配置）
